@@ -16,5 +16,5 @@ To prevent these issues, we decided to create an application that can manage the
 
 ### Documents
 
-* [Vision Statements](Vision-Statements)
+* [Vision Statement](Vision-Statement)
 * [Requirements](Requirements)
