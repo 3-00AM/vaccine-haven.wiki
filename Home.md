@@ -1,4 +1,4 @@
-# Welcome to the VaccineHaven wiki!
+# **Welcome to the VaccineHaven wiki!**
 
 ![Vaccine](https://c.files.bbci.co.uk/16131/production/_115371409_gettyimages-1265248637.jpg)
 
