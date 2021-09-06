@@ -1,6 +1,6 @@
 # **Welcome to the VaccineHaven wiki!**
 
-![Vaccine](https://c.files.bbci.co.uk/16131/production/_115371409_gettyimages-1265248637.jpg)
+![Vaccine](https://images.thequint.com/thequint%2F2021-01%2Fcf93df02-4bcf-4994-8cab-5a30b29b841e%2Fvaccine.jpg?rect=0%2C0%2C2048%2C1152)
 
 
 ---
