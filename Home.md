@@ -29,3 +29,7 @@ To prevent these issues, we decided to create an application that can manage the
 
 * [Vision Statement](Vision-Statement)
 * [Requirements](Requirements)
+
+## References
+
+* [Project Jamboard](https://jamboard.google.com/d/1b1W8udpo7wjtqBhUJN_JyyUcX2S3JdDt2jX41lDL5jM/viewer?f=0)
