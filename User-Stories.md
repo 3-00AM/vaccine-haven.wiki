@@ -2,7 +2,7 @@
 
 
 | Use Story ID  | Title | Priority | Estimate | Description | Acceptance Criteria |
-| :---: | :---: | :---: | :---: | :---: | :--- |
+| :---: | :---: | :---: | :---: | :--- | :--- |
 | 1  | Queue Reservation| Must Have | TBA | **As a** "Service taker" App <br/> **I want to** fetch the name, date, queue time, location, vaccine, same data for the second dose <br/> **So that I can** show name, vaccine, date, queue time and estimate wait time, location for that vaccination | **Given** user already registered for the vaccine at a particular vaccination site and day <br/> **When** I send the GET request to fetch date, queue time, location, vaccine <br/> **Then** "Service site" return the exact data |
 | 2  | Register the Vaccine | Must Have | TBA | As a “Service taker” User <br/> I want to register for a vaccination with the exact vaccine, date time, the location that I choose, and know what the second dose is. And also book for the multiple vaccination site. The person who already takes the vaccine cannot book for more vaccines. <br/> So that I can make the right decision when registering for vaccination and book for another vaccine site. | Given I am at the service provider website before booking for the vaccine. <br/> When I want to book a vaccine and be able to book for more than one site.<br/> Then I can get the booking for all service sites that I want. |
 | 3  | CRUD data to service site | Must Have | TBA | As a “Service taker” App <br/> I want to be able to send registered data to the service site through API <br/> So that I can register data to the database | Given the registration data from the service taker <br/> When sending to service site <br/> Then I can send data to store in the database |
