@@ -19,21 +19,21 @@
 
 ### Non-Functional Requirements
 
-* **Security:** Keep the data of users secure
+* **Security:** Keep the data of users secure.
 
-* **Capacity:** Many concurrent users support
+* **Capacity:** Many concurrent users support.
 
-* **Performance:** Rapid queue response and transition
+* **Performance:** Rapid queue response and transition.
 
-* **Availability:** Should be able to use at least 22 hours/day (2 hours for maintenance)
+* **Availability:** Should be able to use at least 22 hours/day (2 hours for maintenance).
 
-* **Reliability:** Not crash easily and able to work
+* **Reliability:** Not crash easily and able to work.
 
-* **Recoverability:** After a crash happen, the system should back on as fast as possible
+* **Recoverability:** After a crash happen, the system should back on as fast as possible.
 
 * **Maintainability:** With feedback from users, The system always can be updated, changed, and fixed upon the issue.
  
-* **Usability:** User friendly and easy to use
+* **Usability:** User friendly and easy to use.
 
 
 
