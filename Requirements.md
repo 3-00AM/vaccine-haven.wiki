@@ -2,19 +2,19 @@
 
 ### Functional Requirements
 
-1. Can check vaccine location (service site). 
-2. Can check the booking time slot. 
-3. Support multiple-sites booking information per one person 
-4. Can check vaccine booking/queue info. 
+1. User can check vaccine location (service site). 
+2. User can check the booking time slot. 
+3. The application supports multiple-sites booking information per one person.
+4. User can check vaccine booking/queue info. 
       * Location
       * Date
       * Time
-5. Can request for priority change. 
-6. Can walk-in. 
-7. Can cancel queue 
-8. if the user has been proved vaccinated, he/she cannot register for vaccination 
-9. Display the queue info in a nice graphic design 
-10. Can retrieve individual’s booking data from the government
+5. User can request for priority change. 
+6. Walk-in service is provided as one of the optional functions in the application.
+7. User can cancel queue.
+8. If the user has been proved vaccinated, he/she cannot register for vaccination.
+9. Display the queue info in a nice graphic design.
+10. User can retrieve individual’s booking data from the government.
 
 
 ### Non-Functional Requirements
