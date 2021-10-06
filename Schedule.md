@@ -6,4 +6,4 @@
 | 4 | :page_facing_up: CRUD data to service site |
 | TBA | :page_facing_up: Time Calculation <br/> :page_facing_up: Walk in <br/> :page_facing_up: Web Application UI <br/> :page_facing_up: Book Notification <br/> :page_facing_up: Design Web Application UI <br/> :page_facing_up: Test Hook |
 
-![Schedule in Jira](https://imgur.com/k6xi3Nw)
+![Schedule in Jira](https://i.imgur.com/k6xi3Nw.png)
