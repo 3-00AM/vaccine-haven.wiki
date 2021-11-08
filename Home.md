@@ -29,7 +29,9 @@ To prevent these issues, we decided to create an application that can manage the
 
 * [Vision Statement](Vision-Statement)
 * [Requirements](Requirements)
-* [Roadmap](Roadmap)
+* [Schedule](Schedule)
+* [User Stories](User-Stories)
+* [Schedule](https://github.com/3-00AM/vaccine-haven/wiki/Schedule)
 
 ## References
 
