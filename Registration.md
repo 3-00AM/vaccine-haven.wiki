@@ -1,17 +1,18 @@
-![Registration](https://imgur.com/U2N3Mxb)
+![Registration](https://imgur.com/cDhXQpq.png)
 
 
 ## Page Description
 
+The registration page is created to register their personal information to the website for vaccine reservation. A registration page requires seven parameters that need to be fulfilled. After filling in all of the requirements, the user can click the "NEXT" button on the right bottom of the screen for registration, and the website will collect their name into the database.
 
 ## Usage & Descriptions
 
-| Parameter                     |                   Description                  |      Additional Info       |
-|--------------------------|:-------------------------------------------:| :-------------: |
-| Citizen ID     | [james31366](https://github.com/james31366) |  Scrum Master   |
-| Firstname      | [LevNut](https://github.com/LevNut)         |  Product Owner  |
-| Lastname          | [Bheem6005](https://github.com/Bheem6005)   |    Developer    |
-| Birthdate  | [boom210232](https://github.com/boom210232) |    Developer    |
-| Occupation | [KongtappV](https://github.com/KongtappV)   |    Developer    |
-| Phone Number     | [metaras](https://github.com/metaras)       |    Developer    |
-| Address     | [NarawishS](https://github.com/NarawishS)   |    Developer    |
+| Parameters      |                   Descriptions                   |      Requirements       |
+|--------------|:------:| :-------------: |
+| Citizen ID     |    Your citizen id from **National ID Card**      |   13 digits of id   |
+| Firstname      |    Your first name from **Birth Certificate**     |   -   |
+| Lastname       |    Your last name from **Birth Certificate**      |   -   |
+| Birthdate      |    Your date of birth from **Birth Certificate**  |   mm/dd/yyyy   |
+| Occupation     |    Your current **JOB**                           |   -   |
+| Phone Number   |    Your current phone number for contact          |   10 digits of number   |
+| Address        |    Your current address for contact               |   -   |
