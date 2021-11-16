@@ -1,0 +1,5 @@
+![Imgur](https://i.imgur.com/8FF8A3s.png)
+
+## Page Description
+
+This personal information page is created when the user is already registered for the vaccine. It does not needed the reservation from the user to be shown. In additional, it shown all of the user information including their selected vaccine and site.
