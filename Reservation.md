@@ -3,7 +3,7 @@
 
 ## Page Description
 
-The reservation page is created for the user to reserve their selected site and vaccine for an appointment vaccination. A reservation page requires three parameters that need to be fulfilled. After filling in all requirements, the user can click the "NEXT" button on the right bottom of the screen for reservation. The website will reserve their appointment vaccination into the database, which can be found in [My Info]().
+The reservation page is created for the user to reserve their selected site and vaccine for an appointment vaccination. A reservation page requires three parameters that need to be fulfilled. After filling in all requirements, the user can click the "NEXT" button on the right bottom of the screen for reservation. The website will reserve their appointment vaccination into the database, which can be found in [My Info](https://github.com/3-00AM/vaccine-haven/wiki/User-Information-&-Cancellation).
 
 
 ## Usage & Descriptions
