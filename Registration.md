@@ -3,7 +3,7 @@
 
 ## Page Description
 
-The registration page is created to register their personal information to the website for vaccine reservation. A registration page requires seven parameters that need to be fulfilled. After filling in all of the requirements, the user can click the "NEXT" button on the right bottom of the screen for registration, and the website will collect their name into the database.
+The registration page is created to register their personal information to the website for vaccine reservation. A registration page requires seven parameters that need to be fulfilled. After filling in all of the requirements, the user can click the "NEXT" button on the right bottom of the screen for registration, and the website will collect their name into the database. The registered user can reserve the vaccine at [Reservation Page](https://github.com/3-00AM/vaccine-haven/wiki/Reservation).
 
 ## Usage & Descriptions
 
