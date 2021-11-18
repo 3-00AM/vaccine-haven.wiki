@@ -9,6 +9,8 @@
 
 ## Gantt Chart (Jira)
 
-![Schedule in Jira](https://i.imgur.com/k6xi3Nw.png)
+![gantt](https://i.imgur.com/RX8tysP.png)
 
 ## PERT Diagram
+
+![pert](https://i.imgur.com/qKLaXk1.png)
