@@ -10,3 +10,5 @@
 ## Schedule in Jira
 
 ![Schedule in Jira](https://i.imgur.com/k6xi3Nw.png)
+
+## PERT Diagram
