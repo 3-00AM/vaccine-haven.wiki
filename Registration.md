@@ -18,3 +18,5 @@ The registration page is created to register their personal information to the w
 | Address        |    Your current address for contact               |   -   |
 
 <div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
+
+**[Go back to Homepage](Home)**
