@@ -17,6 +17,5 @@ The registration page is created to register their personal information to the w
 | Phone Number   |    Your current phone number for contact          |   10 digits of number   |
 | Address        |    Your current address for contact               |   -   |
 
-<div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
-
 **[Go back to Homepage](Home)**
+<div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
