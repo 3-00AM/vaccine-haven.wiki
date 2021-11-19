@@ -48,5 +48,6 @@ To prevent these issues, we decided to create an application that can manage the
 ## References
 
 * [Project Jamboard](https://jamboard.google.com/d/1b1W8udpo7wjtqBhUJN_JyyUcX2S3JdDt2jX41lDL5jM/viewer?f=0)
+* [Google Doc](https://docs.google.com/document/d/1CPNsvfGw0DIU8mA6qujekmeHlqtP7uMlbeGFkdDkUq4/edit#heading=h.ny9d3wi7h9vf)
 
 <div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
