@@ -16,4 +16,4 @@ This personal information page is created when the user is already registered fo
 
 The user can use the booking cancellation at the bottom left of the user information page. By clicking, it will cancel the user reservation out of the database.
 
-<div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
+**[Go back to Homepage](Home)**
