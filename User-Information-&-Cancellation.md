@@ -21,6 +21,4 @@ The user can use the booking cancellation at the bottom left of the user informa
 
 
 **[Go back to Homepage](Home)**
-
 <div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
-<br>
