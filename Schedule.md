@@ -14,3 +14,5 @@
 ## PERT Diagram
 
 ![pert](https://i.imgur.com/qKLaXk1.png)
+
+**[Go back to Homepage](Home)**
