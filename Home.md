@@ -29,6 +29,13 @@ To prevent these issues, we decided to create an application that can manage the
 
 <div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
 
+## Function Page (Guidance)
+
+* [Registration](https://github.com/3-00AM/vaccine-haven/wiki/Registration)
+* [Reservation](https://github.com/3-00AM/vaccine-haven/wiki/Reservation)
+* [User Information & Cancellation](https://github.com/3-00AM/vaccine-haven/wiki/User-Information-&-Cancellation)
+* [Vaccine Site](https://github.com/3-00AM/vaccine-haven/wiki/Vaccine-Site)
+
 ## Documents
 
 * [Vision Statement](Vision-Statement)
