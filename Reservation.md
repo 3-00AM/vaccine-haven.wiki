@@ -14,4 +14,5 @@ The reservation page is created for the user to reserve their selected site and 
 | Choose Site      |    A Service Site for user to reserve their vaccine     |   -   |
 | Choose Vaccine       |    A Vaccine type for user to reserve      |   -   |
 
+**[Go back to Homepage](Home)**
 <div align="right"> <b><a href="#top">↥ back to top</a></b> </div>
